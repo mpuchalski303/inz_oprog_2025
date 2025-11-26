@@ -26,6 +26,6 @@ int main(){
         return 0;
     }
     cout<<fib(n)<<endl;
-    
+
     return 0;
 }
